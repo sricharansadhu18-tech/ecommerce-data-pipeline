@@ -1,0 +1,5 @@
+order_number,orders,customers,avg_order_value,avg_days_since_previous,median_days_since_previous,same_day_repeat_orders
+1,94990,94990,137.92,,,0
+2,2888,2888,122.82,80.8,28,869
+3,236,236,117.89,62.5,38,50
+4+,93,48,119.72,59.7,31,11
