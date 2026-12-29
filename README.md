@@ -53,7 +53,7 @@ I kept dirty business facts and fixed naming / grain issues in staging instead o
 - ZIP codes left-padded to 5 digits; city names unaccented / title-cased
 - Product `lenght` typos renamed; missing categories → `unknown`
 - Reviews kept at `(review_id, order_id)` because some `review_id`s repeat across orders
-- **8 orders** marked delivered with a null delivery date — left as-is and flagged by a dbt warning (not “fixed”)
+- **8 orders** marked delivered with a null delivery date, left as-is and flagged by a dbt warning (not “fixed”)
 
 Data quality report (before vs after cleaning):
 
@@ -186,7 +186,7 @@ tests/            Python unit tests for ingest
 ## Notes
 
 - Credentials in `.env.example` are local demos only.
-- Dataset licence is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — attribute Olist; don’t use commercially. CSVs are not committed here.
+- Dataset licence is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): attribute Olist; don’t use commercially. CSVs are not committed here.
 - Extract source: [olist/work-at-olist-data](https://github.com/olist/work-at-olist-data/tree/master/datasets) (same data as the Kaggle publish).
 
 ## License

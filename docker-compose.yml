@@ -1,5 +1,5 @@
 # Local modern data stack for the Olist e-commerce analytics project.
-# Demo credentials only — not for production.
+# Demo credentials only, not for production.
 #
 #   cp .env.example .env
 #   docker compose up --build
